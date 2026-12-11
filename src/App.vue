@@ -88,7 +88,7 @@ function scrollTo(id) {
             <span
               class="text-[#eb5b7d] font-black text-[13.5cqw] leading-none tracking-tight"
             >
-              12/5
+              2/27
             </span>
             <div
               class="text-[#3c3b51] font-black text-left flex flex-col justify-center leading-tight"
@@ -103,7 +103,7 @@ function scrollTo(id) {
           <div
             class="text-[#4a784d] font-bold text-[3.8cqw] tracking-normal leading-tight"
           >
-            上課時間:12/5、12/12(連續兩個星期六)
+            上課時間:2/27、3/6(連續兩個星期六)
           </div>
         </div>
       </div>
